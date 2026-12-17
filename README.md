@@ -44,6 +44,13 @@ flutter test
 1. `DropdownButtonFormField` читає `initialValue` лише один раз, тому після зміни категорії у списках лишалися старі одиниці. Тепер у ключі поля є назва категорії й одиниці, і воно створюється заново.
 2. З Фаренгейтом і Кельвіном не вийшло обійтися самим множником, звідси `offset` в `Unit`.
 
-## Скриншоти
+## Скріншоти
 
-Каталог `docs/` - сюди кладуться `flutter doctor` і знімки застосунку (поки не додані).
+Знімки зроблено зі збірки для web у вузькому вікні, як на телефоні.
+
+- [Початковий екран](docs/screenshots/01-start.png)
+- [Введене значення](docs/screenshots/02-input.png)
+- [Результат конвертації](docs/screenshots/03-result.png)
+- [Обмін одиниць місцями](docs/screenshots/04-swap.png)
+- [Список категорій](docs/screenshots/05-category-list.png)
+- [Температура](docs/screenshots/06-temperature.png)
